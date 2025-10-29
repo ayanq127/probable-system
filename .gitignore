@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+models/*.h5
+models/*.pkl
+static/uploads/*

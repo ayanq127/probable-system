@@ -1,0 +1,4 @@
+flask>=2.0
+tensorflow>=2.5
+numpy
+werkzeug
